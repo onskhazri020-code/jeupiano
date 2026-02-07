@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:weightSum="10">
+
+    <!-- GROS BOUTON 1 : PIANISTE GUIDÉ (Zone Bleue) -->
+    <!-- On utilise un ID 'btnPianoGuide' sur le layout pour le rendre cliquable -->
+    <LinearLayout
+        android:id="@+id/btnPianoGuide"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="4.5"
+        android:background="#42A5F5"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?android:attr/selectableItemBackground">
+
+        <!-- Icône ronde (simulée par une image standard ici) -->
+        <ImageView
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:src="@android:drawable/ic_media_play"
+            android:background="@drawable/circle_white_bg"
+            android:padding="10dp"
+            android:layout_marginEnd="15dp"
+            android:contentDescription="Icone Guide"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PIANISTE GUIDÉ"
+            android:textColor="@android:color/white"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- GROS BOUTON 2 : PIANISTE AUTONOME (Zone Cyan/Vert) -->
+    <LinearLayout
+        android:id="@+id/btnPianoAuto"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="4.5"
+        android:background="#26C6DA"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?android:attr/selectableItemBackground">
+
+        <ImageView
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:src="@android:drawable/ic_menu_edit"
+            android:tint="@android:color/white"
+            android:layout_marginEnd="15dp"
+            android:contentDescription="Icone Auto"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PIANISTE\nAUTONOME"
+            android:textColor="@android:color/white"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- BARRE DU BAS (Zone Blanche) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@android:color/white"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp">
+
+        <!-- Texte "salut" à gauche -->
+        <TextView
+            android:id="@+id/txtWelcome"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="salut"
+            android:textSize="20sp"
+            android:textColor="#757575"/>
+
+        <!-- Bouton DÉCONNEXION à droite -->
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DÉCONNEXION"
+            android:textColor="#F44336"
+            android:textStyle="bold"
+            android:background="@android:color/transparent"
+            style="?android:attr/borderlessButtonStyle"/>
+    </LinearLayout>
+
+</LinearLayout>

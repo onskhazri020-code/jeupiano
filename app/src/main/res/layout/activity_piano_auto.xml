@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <!-- Conteneur des touches BLANCHES -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:weightSum="5">
+
+        <Button
+            android:id="@+id/doBtn"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:text="DO"
+            android:textSize="20sp"
+            android:textColor="@android:color/black"
+            android:backgroundTint="@android:color/white"
+            android:gravity="top|center_horizontal"
+            android:paddingTop="30dp"
+            android:stateListAnimator="@null"
+            style="?android:attr/borderlessButtonStyle"/>
+
+        <!-- Ligne de séparation -->
+        <View android:layout_width="match_parent" android:layout_height="2dp" android:background="@android:color/black"/>
+
+        <Button
+            android:id="@+id/reBtn"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:text="RE"
+            android:textSize="20sp"
+            android:textColor="@android:color/black"
+            android:backgroundTint="@android:color/white"
+            android:gravity="top|center_horizontal"
+            android:paddingTop="30dp"
+            android:stateListAnimator="@null"
+            style="?android:attr/borderlessButtonStyle"/>
+
+        <View android:layout_width="match_parent" android:layout_height="2dp" android:background="@android:color/black"/>
+
+        <Button
+            android:id="@+id/miBtn"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:text="MI"
+            android:textSize="20sp"
+            android:textColor="@android:color/black"
+            android:backgroundTint="@android:color/white"
+            android:gravity="top|center_horizontal"
+            android:paddingTop="30dp"
+            android:stateListAnimator="@null"
+            style="?android:attr/borderlessButtonStyle"/>
+
+        <View android:layout_width="match_parent" android:layout_height="2dp" android:background="@android:color/black"/>
+
+        <Button
+            android:id="@+id/faBtn"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:text="FA"
+            android:textSize="20sp"
+            android:textColor="@android:color/black"
+            android:backgroundTint="@android:color/white"
+            android:gravity="top|center_horizontal"
+            android:paddingTop="30dp"
+            android:stateListAnimator="@null"
+            style="?android:attr/borderlessButtonStyle"/>
+
+        <View android:layout_width="match_parent" android:layout_height="2dp" android:background="@android:color/black"/>
+
+        <Button
+            android:id="@+id/solBtn"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:text="SOL"
+            android:textSize="20sp"
+            android:textColor="@android:color/black"
+            android:backgroundTint="@android:color/white"
+            android:gravity="top|center_horizontal"
+            android:paddingTop="30dp"
+            android:stateListAnimator="@null"
+            style="?android:attr/borderlessButtonStyle"/>
+
+    </LinearLayout>
+
+    <!-- Les touches NOIRES (Décoration) -->
+    <!-- IMPORTANT : android:clickable="false" pour que le clic passe au travers si besoin,
+         ou assurez-vous qu'elles ne recouvrent pas toute la zone de clic du bouton blanc -->
+
+    <View
+        android:layout_width="200dp"
+        android:layout_height="60dp"
+        android:background="@android:color/black"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="110dp"
+        android:clickable="false" />
+
+    <View
+        android:layout_width="200dp"
+        android:layout_height="60dp"
+        android:background="@android:color/black"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="260dp"
+        android:clickable="false" />
+
+    <View
+        android:layout_width="200dp"
+        android:layout_height="60dp"
+        android:background="@android:color/black"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="560dp"
+        android:clickable="false" />
+
+</RelativeLayout>
